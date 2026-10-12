@@ -198,9 +198,6 @@ importers:
       eslint:
         specifier: ^9.39.1
         version: 9.39.1
-      glob:
-        specifier: ^13.0.6
-        version: 13.0.6
       mocha:
         specifier: ^11.7.6
         version: 11.7.6
